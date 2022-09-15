@@ -1,5 +1,6 @@
 # How to get the Sequences(Nucleotides and amino-acids and so on...)?
 Reference(Nucleotides):https://www.ncbi.nlm.nih.gov/nuccore/
+
 Reference(amino-acid): https://www.ncbi.nlm.nih.gov/protein/
 
 # How to change Setting?
