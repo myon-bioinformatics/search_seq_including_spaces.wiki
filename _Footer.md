@@ -13,3 +13,7 @@ For,Example, you can execute by using MEGA(https://www.megasoftware.net/)
 
 # What type of sequence search?
 Search sequences including spaces by electrostatic interaction
+
+# How is it possible?
+For example: Nucleic acid medicine(the relations both Pseudogene and microRNA)
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710693/
