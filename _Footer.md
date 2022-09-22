@@ -14,4 +14,4 @@ For,Example, you can execute by using MEGA(https://www.megasoftware.net/)
 #What type of sequence search?
 
 
-![Test Image 1](SEARCH_SEQUENCE_INCLUDING_SPACES_IMAGE.webp)
+![Test Image 1](../SEARCH_SEQUENCE_INCLUDING_SPACES_IMAGE.webp)
