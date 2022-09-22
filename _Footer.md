@@ -8,7 +8,6 @@ Written on input_data.json, so you should change whatever you like
 
 # How to execute alignment?
 You can use some freesoft for helping FASTA File(.fasta format)
-
 For example, you can execute by using MEGA(https://www.megasoftware.net/)
 
 # What type of sequence search?
@@ -16,7 +15,6 @@ Search sequences including spaces by electrostatic interaction
 
 # How is it possible?
 For example: Nucleic acid medicine(the relations both Pseudogene and microRNA)
-
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710693/
 
 # The Hint for creating this tool?
