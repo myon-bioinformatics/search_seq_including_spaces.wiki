@@ -12,4 +12,6 @@ You can use some freesoft for helping FASTA File(.fasta format)
 For,Example, you can execute by using MEGA(https://www.megasoftware.net/)
 
 #What type of sequence search?
-![test_image_01]("SEARCH_SEQUENCE_INCLUDING_SPACES_IMAGE.webp") 
+
+
+![Test Image 1](SEARCH_SEQUENCE_INCLUDING_SPACES_IMAGE.webp)
