@@ -10,3 +10,6 @@ Written on input_data.json, so you should change whatever you like
 You can use some freesoft for helping FASTA File(.fasta format)
 
 For,Example, you can execute by using MEGA(https://www.megasoftware.net/)
+
+#What type of sequence search?
+[]() 
