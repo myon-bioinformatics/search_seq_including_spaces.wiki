@@ -18,6 +18,8 @@ Search sequences including spaces by electrostatic interaction
 For example: The Development of Nucleic acid medicine(the relations both Pseudogene and microRNA)
 
 # The Hint for creating this tool?
-Alu-elements have spacer sequence,....　I came up with an idea that I don't need to search and be ready for the sequence completely with the point of complementarity. 
+Alu-elements have spacer sequence,....　
+
+I came up with an idea that I don't need to search and be ready for the sequence completely with the point of complementarity. 
 
 Referecnce:https://www.ncbi.nlm.nih.gov/pmc/articles/PMC122450/
