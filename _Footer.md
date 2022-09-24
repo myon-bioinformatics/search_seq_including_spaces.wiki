@@ -9,6 +9,8 @@ Written on input_data.json, so you should change whatever you like
 # How to execute alignment?
 You can use some freesoft for helping FASTA File(.fasta format)
 
+![MEGA_IMAGE](https://www.megasoftware.net/images/mega_logo.svg)
+
 For example, you can execute by using MEGA(https://www.megasoftware.net/)
 
 # What type of sequence search?
