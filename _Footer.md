@@ -1,23 +1,21 @@
 # How to get the Sequences(Nucleotides and amino-acids and so on...)?
-About Nucleotides:https://www.ncbi.nlm.nih.gov/nuccore/
-
-About amino-acid: https://www.ncbi.nlm.nih.gov/protein/
+- About Nucleotides:https://www.ncbi.nlm.nih.gov/nuccore/
+- About amino-acid: https://www.ncbi.nlm.nih.gov/protein/
 
 # How to change Setting?
-Written on input_data.json, so you should change whatever you like 
+- Written on input_data.json, so you should change whatever you like 
 
 # How to execute alignment?
-You can use some freesoft for helping FASTA File(.fasta format)
-
-For example, you can execute by using MEGA(https://www.megasoftware.net/)
+- You can use some freesoft for helping FASTA File(.fasta format)
+- For example, you can execute by using MEGA(https://www.megasoftware.net/)
 
 ![MEGA_IMAGE](https://www.megasoftware.net/images/mega_logo.svg)
 
 # What type of sequence search?
-Search sequences including spaces by electrostatic interaction
+- Search sequences including spaces by electrostatic interaction
 
 # How is it possible?
-For example: The Development of Nucleic acid medicine(the relations both Pseudogene and microRNA)
+- For example: The Development of Nucleic acid medicine(the relations both Pseudogene and microRNA)
 
 # The Hint for creating this tool?
 Alu-elements have spacer sequence,....💡　
